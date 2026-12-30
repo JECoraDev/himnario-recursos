@@ -1,5 +1,5 @@
 {
-    "instrumental_base_url":  "https://github.com/JECSupport/himnario-recursos/releases/download/audios-instrumental/",
-    "letra_zip_url":  "https://github.com/JECSupport/himnario-recursos/releases/download/recursos-letra/letra.zip",
-    "cantado_base_url":  "https://github.com/JECSupport/himnario-recursos/releases/download/audios-cantado/"
+    "instrumental_base_url":  "https://github.com/JECoraDev/himnario-recursos/releases/download/audios-instrumental/",
+    "letra_zip_url":  "https://github.com/JECoraDev/himnario-recursos/releases/download/recursos-letra/letra.zip",
+    "cantado_base_url":  "https://github.com/JECoraDev/himnario-recursos/releases/download/audios-cantado/"
 }
